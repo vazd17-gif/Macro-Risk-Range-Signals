@@ -121,6 +121,22 @@ XLE, XBI, XLRE, XLV, XLY, XLG, XOP, XRT, XTL, YCS
 # 0.86-1.00 to each other, GDXU vs GDX is 1.00 to two decimals. GLD is looser at
 # 0.77-0.85, so the metal is a genuinely different read from the miners; the miners
 # are not different reads from each other.
+#
+# GEV (GE Vernova) was added 1 Dec 2026 on request. It carries 673 bars -- it only
+# began trading 27 Mar 2024 on the GE spin-off, which is short for this universe but
+# comfortably past the 192-bar young-history guard, so it scores normally.
+#
+# It is NOT a utility, and the correlations are emphatic about it: over the last 500
+# sessions GEV vs XLU is 0.23 and vs NEE is -0.03. It trades with the electrical-
+# equipment and AI-datacentre complex instead -- VRT 0.73, VST 0.65, TLN 0.61,
+# CEG 0.56, BE 0.53 -- and with SOXL at 0.64, higher than either utility measure.
+# Read it against VRT and the power producers, never against XLU or FUTY. Its two
+# closest comparables of all, ETN at 0.74 and PWR, are not in the universe at all.
+#
+# Volatility sits with the power producers too, not with the utilities: median daily
+# move 1.87% (56% annualised), against CEG 1.88%, TLN 1.89%, VST 2.01% -- and XLU
+# 0.63%. One unit of GEV is therefore a power-producer-sized risk, not a utility-
+# sized one, and its RANGE width should be read on that scale.
 STOCKS = """
 NVDA, AAPL, MSFT, AMZN, GOOGL, GOOG, AVGO, META, TSLA, BRK-B, MU, LLY, JPM, WMT,
 AMD, V, JNJ, XOM, MA, INTC, ABBV, PLTR, BAC, GS, ORCL, CSCO, COST, CVX, KO, LRCX, CAT,
@@ -132,6 +148,7 @@ CDNS, SNPS,
 DELL, VALE, KSPI,
 PANW, FTNT,
 B, NEM,
+GEV,
 MPC, VLO, DINO, VG, GEL, AR, DAR, RRC, MPLX, PSX, SHEL, DVN, COP, PR, CVI, PBR, PBF, CEG, TLN, TGS, PAM, YPF, DK, BP, MTDR, CHRD, XIFR, DKL, VST, ENB, TRP, NEE
 """
 
