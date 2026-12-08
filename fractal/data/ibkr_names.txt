@@ -3,7 +3,7 @@
 # This file exists because the scheduled job CANNOT read IBKR directly: the
 # brokerage connector is an MCP tool available to Claude in a session, not to a
 # cron'd python process. So the list is persisted here and refreshed on request.
-# Last refreshed from a live account read: 2026-12-01 20:04.
+# Last refreshed from a live account read: 2026-12-08 21:39.
 #   (format: YYYY-MM-DD HH:MM local. The chart mail warns when this is
 #    more than 4 hours old, so the TIME matters, not just the date.)
 #
@@ -16,7 +16,9 @@
 
 # --- stock positions
 AMZN
+AVGO
 B
+CDNS
 EWZS
 GEV
 GOOG
@@ -25,6 +27,7 @@ MELI
 NEM
 NOK
 PLTR
+SNPS
 VALE
 
 # --- option-only underlyings (no stock leg, but real exposure)
